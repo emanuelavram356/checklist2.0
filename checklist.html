@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checklist</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .checkbox-item {
+            margin-bottom: 10px;
+        }
+        input[type="checkbox"] {
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Checklist</h1>
+    <div id="checklist"></div>
+
+    <script>
+        const checklist = document.getElementById('checklist');
+        
+        for (let i = 1; i <= 5; i++) {
+            const div = document.createElement('div');
+            div.className = 'checkbox-item';
+            
+            const checkbox = document.createElement('input');
+            checkbox.type = 'checkbox';
+            
+            const label = document.createElement('label');
+            label.textContent = `#${i}`;
+            
+            div.appendChild(checkbox);
+            div.appendChild(label);
+            checklist.appendChild(div);
+        }
+    </script>
+</body>
+</html>
